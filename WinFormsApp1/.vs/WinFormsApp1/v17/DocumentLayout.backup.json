@@ -3,6 +3,26 @@
   "WorkspaceRootPath": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\services\\createappointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\services\\createappointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\model\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\model\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\services\\createemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\services\\createemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\services\\createinvoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\services\\createinvoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\services\\updatepatient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\services\\updatepatient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\services\\updatemedicalrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\services\\updatemedicalrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -11,36 +31,16 @@
       "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\services\\updateemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\services\\searchmedicalrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\services\\searchmedicalrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\services\\searchpatient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\services\\searchpatient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\ports\\searchmedicalrecordport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\ports\\searchmedicalrecordport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\model\\medicalrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\model\\medicalrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\ports\\medicalrecordport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\ports\\medicalrecordport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\services\\updatepatient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\services\\updatepatient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\model\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\model\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\services\\searchorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\services\\searchorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\services\\searchmedicalrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\services\\searchmedicalrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\services\\createvisit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -59,64 +59,36 @@
       "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\services\\createmedicalrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\services\\createinvoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\services\\createinvoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\services\\createemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\services\\createemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\services\\createappointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\services\\createappointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\ports\\orderport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\ports\\orderport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\ports\\employeeportupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\ports\\employeeportupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\ports\\createorderport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\ports\\createorderport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\ports\\visitport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\ports\\visitport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\ports\\updatemedicalrecordport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\ports\\updatemedicalrecordport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\ports\\searchorderport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\ports\\searchorderport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\ports\\searchpatientport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\ports\\searchpatientport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\ports\\searchmedicalrecordport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\ports\\searchmedicalrecordport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\ports\\patientportupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\ports\\patientportupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\ports\\patientport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\ports\\patientport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\ports\\employeeport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\ports\\employeeport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\ports\\orderport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\ports\\orderport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\ports\\appointmentport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\ports\\appointmentport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\model\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\model\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\ports\\visitport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\ports\\visitport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\ports\\searchpatientport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\ports\\searchpatientport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\ports\\patientportupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\ports\\patientportupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\ports\\medicalrecordport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\ports\\medicalrecordport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\ports\\medicalorderport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -127,8 +99,20 @@
       "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\ports\\invoiceport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\model\\billing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\model\\billing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\ports\\employeeportupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\ports\\employeeportupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\ports\\employeeport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\ports\\employeeport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\ports\\createorderport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\ports\\createorderport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\ports\\appointmentport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\ports\\appointmentport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\model\\vitaldata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -171,6 +155,10 @@
       "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\model\\medicationorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\model\\medicalrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\model\\medicalrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\model\\medicalorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\model\\medicalorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -183,6 +171,14 @@
       "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\model\\healthinsurance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\model\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\model\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\model\\diagnostichelp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\model\\diagnostichelp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\model\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\model\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -191,8 +187,8 @@
       "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\model\\clinichistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\model\\diagnostichelp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\model\\diagnostichelp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\domine\\model\\billing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|solutionrelative:domine\\model\\billing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{31F12793-567C-4C90-8462-FC90ACF0629E}|WinFormsApp1.csproj|c:\\users\\valen\\onedrive\\documentos\\herramientas-de-programaci-n\\winformsapp1\\winformsapp1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
@@ -210,128 +206,115 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "SearchPatient.cs",
-              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\SearchPatient.cs",
-              "RelativeDocumentMoniker": "Domine\\services\\SearchPatient.cs",
-              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\SearchPatient.cs",
-              "RelativeToolTip": "Domine\\services\\SearchPatient.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAA1AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-15T02:04:55.763Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "SearchMedicalRecord.cs",
-              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\SearchMedicalRecord.cs",
-              "RelativeDocumentMoniker": "Domine\\services\\SearchMedicalRecord.cs",
-              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\SearchMedicalRecord.cs",
-              "RelativeToolTip": "Domine\\services\\SearchMedicalRecord.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-15T03:19:01.959Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "UpdateEmployee.cs",
-              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\UpdateEmployee.cs",
-              "RelativeDocumentMoniker": "Domine\\services\\UpdateEmployee.cs",
-              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\UpdateEmployee.cs",
-              "RelativeToolTip": "Domine\\services\\UpdateEmployee.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABsAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-15T01:10:25.544Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "UpdateMedicalRecord.cs",
-              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\UpdateMedicalRecord.cs",
-              "RelativeDocumentMoniker": "Domine\\services\\UpdateMedicalRecord.cs",
-              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\UpdateMedicalRecord.cs",
-              "RelativeToolTip": "Domine\\services\\UpdateMedicalRecord.cs",
-              "ViewState": "AgIAABwAAACASimllFIlwBUAAABNAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-15T03:04:07.364Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "SearchMedicalRecordPort.cs",
-              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\SearchMedicalRecordPort.cs",
-              "RelativeDocumentMoniker": "Domine\\ports\\SearchMedicalRecordPort.cs",
-              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\SearchMedicalRecordPort.cs",
-              "RelativeToolTip": "Domine\\ports\\SearchMedicalRecordPort.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-15T03:21:30.609Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "MedicalRecord.cs",
-              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\MedicalRecord.cs",
-              "RelativeDocumentMoniker": "Domine\\model\\MedicalRecord.cs",
-              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\MedicalRecord.cs",
-              "RelativeToolTip": "Domine\\model\\MedicalRecord.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAqwAoAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-17T02:17:48.661Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "MedicalRecordPort.cs",
-              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\MedicalRecordPort.cs",
-              "RelativeDocumentMoniker": "Domine\\ports\\MedicalRecordPort.cs",
-              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\MedicalRecordPort.cs",
-              "RelativeToolTip": "Domine\\ports\\MedicalRecordPort.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAIwA8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-15T02:11:59.322Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
               "Title": "UpdatePatient.cs",
               "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\UpdatePatient.cs",
               "RelativeDocumentMoniker": "Domine\\services\\UpdatePatient.cs",
               "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\UpdatePatient.cs",
               "RelativeToolTip": "Domine\\services\\UpdatePatient.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAABUAAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBkAAABUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-15T01:25:55.375Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Employee.cs",
-              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\Employee.cs",
-              "RelativeDocumentMoniker": "Domine\\model\\Employee.cs",
-              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\Employee.cs",
-              "RelativeToolTip": "Domine\\model\\Employee.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "CreateAppointment.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\CreateAppointment.cs",
+              "RelativeDocumentMoniker": "Domine\\services\\CreateAppointment.cs",
+              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\CreateAppointment.cs",
+              "RelativeToolTip": "Domine\\services\\CreateAppointment.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-23T00:21:57.104Z",
+              "WhenOpened": "2025-09-15T01:52:25.005Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 2,
+              "Title": "CreateEmployee.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\CreateEmployee.cs",
+              "RelativeDocumentMoniker": "Domine\\services\\CreateEmployee.cs",
+              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\CreateEmployee.cs",
+              "RelativeToolTip": "Domine\\services\\CreateEmployee.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T01:07:12.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateInvoice.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\CreateInvoice.cs",
+              "RelativeDocumentMoniker": "Domine\\services\\CreateInvoice.cs",
+              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\CreateInvoice.cs",
+              "RelativeToolTip": "Domine\\services\\CreateInvoice.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T01:32:50.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\Appointment.cs",
+              "RelativeDocumentMoniker": "Domine\\model\\Appointment.cs",
+              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\Appointment.cs",
+              "RelativeToolTip": "Domine\\model\\Appointment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T23:54:15.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UpdateMedicalRecord.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\UpdateMedicalRecord.cs",
+              "RelativeDocumentMoniker": "Domine\\services\\UpdateMedicalRecord.cs",
+              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\UpdateMedicalRecord.cs",
+              "RelativeToolTip": "Domine\\services\\UpdateMedicalRecord.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T03:04:07.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UpdateEmployee.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\UpdateEmployee.cs",
+              "RelativeDocumentMoniker": "Domine\\services\\UpdateEmployee.cs",
+              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\UpdateEmployee.cs",
+              "RelativeToolTip": "Domine\\services\\UpdateEmployee.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T01:10:25.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SearchPatient.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\SearchPatient.cs",
+              "RelativeDocumentMoniker": "Domine\\services\\SearchPatient.cs",
+              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\SearchPatient.cs",
+              "RelativeToolTip": "Domine\\services\\SearchPatient.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T02:04:55.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "SearchOrder.cs",
               "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\SearchOrder.cs",
               "RelativeDocumentMoniker": "Domine\\services\\SearchOrder.cs",
@@ -340,6 +323,19 @@
               "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-15T02:01:35.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SearchMedicalRecord.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\SearchMedicalRecord.cs",
+              "RelativeDocumentMoniker": "Domine\\services\\SearchMedicalRecord.cs",
+              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\SearchMedicalRecord.cs",
+              "RelativeToolTip": "Domine\\services\\SearchMedicalRecord.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T03:19:01.959Z",
               "EditorCaption": ""
             },
             {
@@ -363,7 +359,7 @@
               "RelativeDocumentMoniker": "Domine\\services\\CreatePatient.cs",
               "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\CreatePatient.cs",
               "RelativeToolTip": "Domine\\services\\CreatePatient.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAoAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-15T01:19:30.651Z",
               "EditorCaption": ""
@@ -376,7 +372,7 @@
               "RelativeDocumentMoniker": "Domine\\services\\CreateOrder.cs",
               "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\CreateOrder.cs",
               "RelativeToolTip": "Domine\\services\\CreateOrder.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-15T03:25:09.753Z",
               "EditorCaption": ""
@@ -389,7 +385,7 @@
               "RelativeDocumentMoniker": "Domine\\services\\CreateMedicalRecord.cs",
               "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\CreateMedicalRecord.cs",
               "RelativeToolTip": "Domine\\services\\CreateMedicalRecord.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-15T02:10:49.815Z",
               "EditorCaption": ""
@@ -397,84 +393,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 14,
-              "Title": "CreateInvoice.cs",
-              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\CreateInvoice.cs",
-              "RelativeDocumentMoniker": "Domine\\services\\CreateInvoice.cs",
-              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\CreateInvoice.cs",
-              "RelativeToolTip": "Domine\\services\\CreateInvoice.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAiwA0AAAAsAAAAAAAAAA==",
+              "Title": "VisitPort.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\VisitPort.cs",
+              "RelativeDocumentMoniker": "Domine\\ports\\VisitPort.cs",
+              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\VisitPort.cs",
+              "RelativeToolTip": "Domine\\ports\\VisitPort.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-15T01:32:50.794Z",
+              "WhenOpened": "2025-09-15T01:56:34.024Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 15,
-              "Title": "CreateEmployee.cs",
-              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\CreateEmployee.cs",
-              "RelativeDocumentMoniker": "Domine\\services\\CreateEmployee.cs",
-              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\CreateEmployee.cs",
-              "RelativeToolTip": "Domine\\services\\CreateEmployee.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB0AAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-15T01:07:12.543Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "CreateAppointment.cs",
-              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\CreateAppointment.cs",
-              "RelativeDocumentMoniker": "Domine\\services\\CreateAppointment.cs",
-              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\services\\CreateAppointment.cs",
-              "RelativeToolTip": "Domine\\services\\CreateAppointment.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-15T01:52:25.005Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "OrderPort.cs",
-              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\OrderPort.cs",
-              "RelativeDocumentMoniker": "Domine\\ports\\OrderPort.cs",
-              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\OrderPort.cs",
-              "RelativeToolTip": "Domine\\ports\\OrderPort.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-23T00:18:34.314Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "EmployeePortUpdate.cs",
-              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\EmployeePortUpdate.cs",
-              "RelativeDocumentMoniker": "Domine\\ports\\EmployeePortUpdate.cs",
-              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\EmployeePortUpdate.cs",
-              "RelativeToolTip": "Domine\\ports\\EmployeePortUpdate.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-15T01:12:44.946Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "CreateOrderPort.cs",
-              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\CreateOrderPort.cs",
-              "RelativeDocumentMoniker": "Domine\\ports\\CreateOrderPort.cs",
-              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\CreateOrderPort.cs",
-              "RelativeToolTip": "Domine\\ports\\CreateOrderPort.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-15T03:28:07.102Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
               "Title": "UpdateMedicalRecordPort.cs",
               "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\UpdateMedicalRecordPort.cs",
               "RelativeDocumentMoniker": "Domine\\ports\\UpdateMedicalRecordPort.cs",
@@ -487,85 +418,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "SearchOrderPort.cs",
-              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\SearchOrderPort.cs",
-              "RelativeDocumentMoniker": "Domine\\ports\\SearchOrderPort.cs",
-              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\SearchOrderPort.cs",
-              "RelativeToolTip": "Domine\\ports\\SearchOrderPort.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-23T00:07:01.029Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "PatientPort.cs",
-              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\PatientPort.cs",
-              "RelativeDocumentMoniker": "Domine\\ports\\PatientPort.cs",
-              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\PatientPort.cs",
-              "RelativeToolTip": "Domine\\ports\\PatientPort.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-15T01:23:39.392Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "EmployeePort.cs",
-              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\EmployeePort.cs",
-              "RelativeDocumentMoniker": "Domine\\ports\\EmployeePort.cs",
-              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\EmployeePort.cs",
-              "RelativeToolTip": "Domine\\ports\\EmployeePort.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-15T01:08:58.108Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "AppointmentPort.cs",
-              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\AppointmentPort.cs",
-              "RelativeDocumentMoniker": "Domine\\ports\\AppointmentPort.cs",
-              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\AppointmentPort.cs",
-              "RelativeToolTip": "Domine\\ports\\AppointmentPort.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-15T01:53:28.508Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "Appointment.cs",
-              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\Appointment.cs",
-              "RelativeDocumentMoniker": "Domine\\model\\Appointment.cs",
-              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\Appointment.cs",
-              "RelativeToolTip": "Domine\\model\\Appointment.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-15T23:54:15.244Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "VisitPort.cs",
-              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\VisitPort.cs",
-              "RelativeDocumentMoniker": "Domine\\ports\\VisitPort.cs",
-              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\VisitPort.cs",
-              "RelativeToolTip": "Domine\\ports\\VisitPort.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-15T01:56:34.024Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 16,
               "Title": "SearchPatientPort.cs",
               "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\SearchPatientPort.cs",
               "RelativeDocumentMoniker": "Domine\\ports\\SearchPatientPort.cs",
@@ -578,7 +431,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 17,
+              "Title": "SearchMedicalRecordPort.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\SearchMedicalRecordPort.cs",
+              "RelativeDocumentMoniker": "Domine\\ports\\SearchMedicalRecordPort.cs",
+              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\SearchMedicalRecordPort.cs",
+              "RelativeToolTip": "Domine\\ports\\SearchMedicalRecordPort.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T03:21:30.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
               "Title": "PatientPortUpdate.cs",
               "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\PatientPortUpdate.cs",
               "RelativeDocumentMoniker": "Domine\\ports\\PatientPortUpdate.cs",
@@ -591,7 +457,46 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 19,
+              "Title": "PatientPort.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\PatientPort.cs",
+              "RelativeDocumentMoniker": "Domine\\ports\\PatientPort.cs",
+              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\PatientPort.cs",
+              "RelativeToolTip": "Domine\\ports\\PatientPort.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T01:23:39.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "OrderPort.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\OrderPort.cs",
+              "RelativeDocumentMoniker": "Domine\\ports\\OrderPort.cs",
+              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\OrderPort.cs",
+              "RelativeToolTip": "Domine\\ports\\OrderPort.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T00:18:34.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MedicalRecordPort.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\MedicalRecordPort.cs",
+              "RelativeDocumentMoniker": "Domine\\ports\\MedicalRecordPort.cs",
+              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\MedicalRecordPort.cs",
+              "RelativeToolTip": "Domine\\ports\\MedicalRecordPort.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAIwBIAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T02:11:59.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
               "Title": "MedicalOrderPort.cs",
               "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\MedicalOrderPort.cs",
               "RelativeDocumentMoniker": "Domine\\ports\\MedicalOrderPort.cs",
@@ -604,7 +509,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 23,
               "Title": "InvoicePort.cs",
               "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\InvoicePort.cs",
               "RelativeDocumentMoniker": "Domine\\ports\\InvoicePort.cs",
@@ -617,20 +522,59 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "Billing.cs",
-              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\Billing.cs",
-              "RelativeDocumentMoniker": "Domine\\model\\Billing.cs",
-              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\Billing.cs",
-              "RelativeToolTip": "Domine\\model\\Billing.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "DocumentIndex": 24,
+              "Title": "EmployeePortUpdate.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\EmployeePortUpdate.cs",
+              "RelativeDocumentMoniker": "Domine\\ports\\EmployeePortUpdate.cs",
+              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\EmployeePortUpdate.cs",
+              "RelativeToolTip": "Domine\\ports\\EmployeePortUpdate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-09T04:17:15.662Z",
+              "WhenOpened": "2025-09-15T01:12:44.946Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 25,
+              "Title": "EmployeePort.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\EmployeePort.cs",
+              "RelativeDocumentMoniker": "Domine\\ports\\EmployeePort.cs",
+              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\EmployeePort.cs",
+              "RelativeToolTip": "Domine\\ports\\EmployeePort.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T01:08:58.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CreateOrderPort.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\CreateOrderPort.cs",
+              "RelativeDocumentMoniker": "Domine\\ports\\CreateOrderPort.cs",
+              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\CreateOrderPort.cs",
+              "RelativeToolTip": "Domine\\ports\\CreateOrderPort.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T03:28:07.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AppointmentPort.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\AppointmentPort.cs",
+              "RelativeDocumentMoniker": "Domine\\ports\\AppointmentPort.cs",
+              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\ports\\AppointmentPort.cs",
+              "RelativeToolTip": "Domine\\ports\\AppointmentPort.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T01:53:28.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
               "Title": "VitalData.cs",
               "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\VitalData.cs",
               "RelativeDocumentMoniker": "Domine\\model\\VitalData.cs",
@@ -643,7 +587,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 29,
               "Title": "Visit.cs",
               "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\Visit.cs",
               "RelativeDocumentMoniker": "Domine\\model\\Visit.cs",
@@ -656,7 +600,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 30,
               "Title": "Procedure.cs",
               "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\Procedure.cs",
               "RelativeDocumentMoniker": "Domine\\model\\Procedure.cs",
@@ -669,7 +613,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 31,
               "Title": "Person.cs",
               "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\Person.cs",
               "RelativeDocumentMoniker": "Domine\\model\\Person.cs",
@@ -682,20 +626,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 32,
               "Title": "patient.cs",
               "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\patient.cs",
               "RelativeDocumentMoniker": "Domine\\model\\patient.cs",
               "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\patient.cs",
               "RelativeToolTip": "Domine\\model\\patient.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-01T05:08:58.515Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 33,
               "Title": "OrderProcedures.cs",
               "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\OrderProcedures.cs",
               "RelativeDocumentMoniker": "Domine\\model\\OrderProcedures.cs",
@@ -708,7 +652,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 34,
               "Title": "OrderHelp.cs",
               "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\OrderHelp.cs",
               "RelativeDocumentMoniker": "Domine\\model\\OrderHelp.cs",
@@ -721,7 +665,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 35,
               "Title": "Order.cs",
               "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\Order.cs",
               "RelativeDocumentMoniker": "Domine\\model\\Order.cs",
@@ -734,7 +678,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 36,
               "Title": "Medications.cs",
               "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\Medications.cs",
               "RelativeDocumentMoniker": "Domine\\model\\Medications.cs",
@@ -747,7 +691,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 37,
               "Title": "MedicationOrder.cs",
               "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\MedicationOrder.cs",
               "RelativeDocumentMoniker": "Domine\\model\\MedicationOrder.cs",
@@ -760,7 +704,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 38,
+              "Title": "MedicalRecord.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\MedicalRecord.cs",
+              "RelativeDocumentMoniker": "Domine\\model\\MedicalRecord.cs",
+              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\MedicalRecord.cs",
+              "RelativeToolTip": "Domine\\model\\MedicalRecord.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T02:17:48.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
               "Title": "MedicalOrder.cs",
               "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\MedicalOrder.cs",
               "RelativeDocumentMoniker": "Domine\\model\\MedicalOrder.cs",
@@ -773,7 +730,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 40,
               "Title": "Invoice.cs",
               "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\Invoice.cs",
               "RelativeDocumentMoniker": "Domine\\model\\Invoice.cs",
@@ -786,7 +743,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 41,
               "Title": "HealthInsurance.cs",
               "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\HealthInsurance.cs",
               "RelativeDocumentMoniker": "Domine\\model\\HealthInsurance.cs",
@@ -799,33 +756,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
-              "Title": "Contact.cs",
-              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\Contact.cs",
-              "RelativeDocumentMoniker": "Domine\\model\\Contact.cs",
-              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\Contact.cs",
-              "RelativeToolTip": "Domine\\model\\Contact.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 42,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\Employee.cs",
+              "RelativeDocumentMoniker": "Domine\\model\\Employee.cs",
+              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\Employee.cs",
+              "RelativeToolTip": "Domine\\model\\Employee.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-09T04:03:53.016Z",
+              "WhenOpened": "2025-09-23T00:21:57.104Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
-              "Title": "ClinicHistory.cs",
-              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\ClinicHistory.cs",
-              "RelativeDocumentMoniker": "Domine\\model\\ClinicHistory.cs",
-              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\ClinicHistory.cs",
-              "RelativeToolTip": "Domine\\model\\ClinicHistory.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-09T04:06:11.754Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 43,
               "Title": "DiagnosticHelp.cs",
               "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\DiagnosticHelp.cs",
               "RelativeDocumentMoniker": "Domine\\model\\DiagnosticHelp.cs",
@@ -838,7 +782,46 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 44,
+              "Title": "Contact.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\Contact.cs",
+              "RelativeDocumentMoniker": "Domine\\model\\Contact.cs",
+              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\Contact.cs",
+              "RelativeToolTip": "Domine\\model\\Contact.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T04:03:53.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ClinicHistory.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\ClinicHistory.cs",
+              "RelativeDocumentMoniker": "Domine\\model\\ClinicHistory.cs",
+              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\ClinicHistory.cs",
+              "RelativeToolTip": "Domine\\model\\ClinicHistory.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T04:06:11.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Billing.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\Billing.cs",
+              "RelativeDocumentMoniker": "Domine\\model\\Billing.cs",
+              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Domine\\model\\Billing.cs",
+              "RelativeToolTip": "Domine\\model\\Billing.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T04:17:15.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
               "Title": "WinFormsApp1.csproj",
               "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\WinFormsApp1.csproj",
               "RelativeDocumentMoniker": "WinFormsApp1.csproj",
@@ -850,7 +833,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 48,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\Herramientas-de-programaci-n\\WinFormsApp1\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
